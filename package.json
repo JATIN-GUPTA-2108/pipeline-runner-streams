@@ -1,12 +1,19 @@
 {
   "name": "pipeline-runner-streams",
   "version": "0.1.2",
+  "description": "Promise-based Node.js stream pipeline runner with progress tracking and controlled parallel transforms.",
   "type": "commonjs",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
   "scripts": {
     "build": "tsc",
-    "test": "node --test"
+    "test": "node --test dist"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
@@ -42,5 +49,6 @@
     "dist",
     "README.md",
     "package.json"
-  ]
+  ],
+  "license": "MIT"
 }
