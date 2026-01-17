@@ -15,6 +15,29 @@
   "engines": {
     "node": ">=18"
   },
+  "keywords": [
+    "node",
+    "nodejs",
+    "streams",
+    "stream",
+    "stream-pipeline",
+    "pipeline",
+    "stream-processing",
+    "data-pipeline",
+    "parallel-processing",
+    "concurrency",
+    "async",
+    "async-await",
+    "backpressure",
+    "etl",
+    "file-processing",
+    "batch-processing",
+    "transform-stream",
+    "readable-stream",
+    "writable-stream",
+    "developer-tools",
+    "backend"
+  ],
   "files": [
     "dist",
     "README.md",
